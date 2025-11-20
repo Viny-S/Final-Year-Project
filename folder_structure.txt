@@ -1,0 +1,63 @@
+|-- .env
+|-- .requirements.txt
++-- backend/
+|   +-- __pycache__/
+|   |   |-- app.cpython-310.pyc
+|   |   |-- config.cpython-310.pyc
+|   |   |-- dump_users.cpython-310.pyc
+|   |   |-- password.cpython-310.pyc
+|   |-- app.py
+|   |-- config.py
+|   +-- data/
+|   |   |-- database.db
+|   |   |-- dummy.db
+|   |-- dump_users.py
+|   |-- password.py
+|   +-- routes/
+|   |   +-- __pycache__/
+|   |   |   |-- analytics.cpython-310.pyc
+|   |   |   |-- auth.cpython-310.pyc
+|   |   |   |-- detect.cpython-310.pyc
+|   |   |   |-- prevent.cpython-310.pyc
+|   |   |   |-- simulate.cpython-310.pyc
+|   |   |-- analytics.py
+|   |   |-- auth.py
+|   |   |-- authen.py
+|   |   |-- simulate.py
+|   |   |-- simulatio.py
+|   +-- utils/
+|   |   +-- __pycache__/
+|   |   |   |-- decryptor.cpython-310.pyc
+|   |   |   |-- encryptor.cpython-310.pyc
+|   |   |   |-- logger.cpython-310.pyc
+|   |   |-- decryptor.py
+|   |   |-- encryptor.py
+|   |   |-- logger.py
+|-- clean_structure.txt
+|-- folder_structure.txt
++-- frontend/
+|   +-- __pycache__/
+|   |   |-- dashboard.cpython-310.pyc
+|   |-- dashboard.py
+|-- generate_tree.py
++-- logs/
+|   |-- auth_events.log
+|   |-- brute_force_failure.log
+|   |-- brute_force_failure_20250522_213128.log
+|   |-- brute_force_success.log
+|   |-- brute_force_success_20250522_213120.log
+|   |-- eavesdropping_failure.log
+|   |-- eavesdropping_failure_20250522_213147.log
+|   |-- eavesdropping_success.log
+|   |-- eavesdropping_success_20250522_213156.log
+|   |-- sql_injection_failure.log
+|   |-- sql_injection_failure_20250522_213136.log
+|   |-- sql_injection_success.log
+|   |-- sql_injection_success_20250522_213131.log
+|   |-- traffic_analysis_failure.log
+|   |-- traffic_analysis_failure_20250522_213207.log
+|   |-- traffic_analysis_success.log
+|   |-- traffic_analysis_success_20250522_213201.log
++-- tests/
+|   |-- test_auth.py
+|   |-- test_sql_injection.py
